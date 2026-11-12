@@ -23,7 +23,7 @@ class IntellectProfile:
 
 I'm a Master's student and former Full Stack Developer working at the bridge between production-grade software and **Artificial Intelligence**. I'm not satisfied treating AI as a black box. I want to know exactly how networks and architecture work under the hood.
 
-I trace modern deep learning architectures back to the mathematics, and foundational papers they came from, and then follow them forward down to imporvements. My goal is to build accessible **world models** and **vision-language technologies** that automate grueling manual work and simplify complex tasks for people who need it most.
+I trace modern deep learning architectures back to the mathematics, and foundational papers they came from, and then follow them forward down to imporvements. I am currently focusing on **vision-language technologies** that automate grueling manual work and simplify complex tasks for people who need it most.
 
 ### 🌍 Philosophy & Impact
 
