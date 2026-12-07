@@ -21,9 +21,9 @@ class IntellectProfile:
     obsession       = "How neural operations compile down to low-level execution"
 ```
 
-I'm a Master's student and former Full Stack Developer working at the bridge between production-grade software and **Artificial Intelligence**. I'm not satisfied treating AI as a black box. I want to know exactly how networks and architecture work under the hood.
+I'm a Master's student and former Full Stack Developer working to make computers understand scenario through and solve problems through **Artificial Intelligence**. I'm not satisfied treating AI as a black box. I want to know exactly how networks and architecture work under the hood.
 
-I trace modern deep learning architectures back to the mathematics, and foundational papers they came from, and then follow them forward down to imporvements. I am currently focusing on **vision-language technologies** that automate grueling manual work and simplify complex tasks for people who need it most.
+I trace modern deep learning architectures back to the mathematics, and foundational papers they came from, and then follow them forward down to imporvements. I am currently focusing on **vision-language technologies** to simplify complex tasks for people who need it most.
 
 ### 🌍 Philosophy & Impact
 
